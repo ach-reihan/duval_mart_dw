@@ -1,0 +1,16 @@
+kode_promosi,nama_promosi,kategori_target,diskon_pct,tanggal_mulai,tanggal_selesai,kanal_promo
+NON-PROMO,Harga Reguler,Semua Kategori,0.0,2024-01-01,2027-12-31,Toko
+PRM-2412-NATAL,Duval Year End Treats,Makanan Ringan,15.0,2024-12-15,2024-12-31,Toko & Member
+PRM-2501-SEGAR,Fresh January Cold Drinks,Minuman Dingin,12.0,2025-01-10,2025-01-25,Toko
+PRM-2503-RAMADAN,Paket Hemat Ramadan,Sembako & Dapur,10.0,2025-03-01,2025-03-30,Toko & Member
+PRM-2505-KOPI,Morning Coffee Rush,Kopi & Siap Saji,15.0,2025-05-05,2025-05-20,Member App
+PRM-2507-LIBUR,School Holiday Snack Fest,Makanan Ringan,15.0,2025-07-01,2025-07-15,Toko
+PRM-2508-MERDEKA,Promo Kemerdekaan 17%,Minuman Dingin,17.0,2025-08-10,2025-08-20,Toko
+PRM-2510-CLEAN,Clean Home October,Kebersihan Rumah,12.0,2025-10-01,2025-10-15,Toko
+PRM-2512-NATAL,December Fest Duval Mart,Kopi & Siap Saji,15.0,2025-12-15,2025-12-31,Toko & Member
+PRM-2602-RAMADAN,Ramadan Berkah Sembako,Sembako & Dapur,10.0,2026-02-18,2026-03-20,Toko & Member
+PRM-2605-SUMMER,Beat The Heat Drink Promo,Minuman Dingin,18.0,2026-05-10,2026-05-25,Toko
+PRM-2608-MERDEKA,Merdeka Ngopi Hemat,Kopi & Siap Saji,17.0,2026-08-12,2026-08-22,Member App
+PRM-2610-CARE,Self Care Fair,Personal Care,15.0,2026-10-05,2026-10-20,Toko
+PRM-2612-DES,December Chill & Sip,Minuman Dingin,15.0,2026-12-01,2026-12-15,Toko & Member
+PRM-INVALID,Promo Diskon Minus,Makanan Ringan,-10.0,2026-11-01,2026-11-10,Toko

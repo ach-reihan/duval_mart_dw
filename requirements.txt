@@ -1,0 +1,10 @@
+pandas
+numpy
+SQLAlchemy
+psycopg2-binary
+requests
+openpyxl
+python-dotenv
+Faker
+streamlit
+plotly
